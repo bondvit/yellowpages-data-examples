@@ -1,0 +1,65 @@
+[
+  {
+    "business_name": "RR Plumbing Roto-Rooter",
+    "phone": "(917) 997-7507",
+    "street": "450 7th Ave",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10001",
+    "website": "https://www.rotorooter.com/manhattan/?utm_source=iyp&utm_medium=paid&utm_campaign=iyp",
+    "categories": [
+      "Plumbers",
+      "Plumbing-Drain & Sewer Cleaning",
+      "Fire & Water Damage Restoration"
+    ],
+    "rating": null,
+    "review_count": null,
+    "years_in_business": 91,
+    "yp_url": "https://www.yellowpages.com/new-york-ny/mip/rr-plumbing-roto-rooter-574238364?lid=1002194259108",
+    "is_ad": false,
+    "parse_confidence": 1,
+    "warnings": []
+  },
+  {
+    "business_name": "All Pro Cleaning & Restoration",
+    "phone": "(844) 574-1739",
+    "street": "13 Haven St",
+    "city": "Elmsford",
+    "state": "NY",
+    "zip": "10523",
+    "website": "http://www.allprorestoration.com",
+    "categories": [
+      "Plumbers",
+      "Fire & Water Damage Restoration",
+      "Water Damage Restoration"
+    ],
+    "rating": null,
+    "review_count": null,
+    "years_in_business": 39,
+    "yp_url": "https://www.yellowpages.com/elmsford-ny/mip/all-pro-cleaning-restoration-577846099?lid=1002194203127",
+    "is_ad": false,
+    "parse_confidence": 1,
+    "warnings": []
+  },
+  {
+    "business_name": "Aladdin Plumbing Corp.",
+    "phone": "(347) 395-4715",
+    "street": "55 Garnet Street",
+    "city": "Kings County",
+    "state": "NY",
+    "zip": "11231",
+    "website": "https://www.aladdinplumbingcorp.com",
+    "categories": [
+      "Plumbers",
+      "Air Conditioning Contractors & Systems",
+      "Ventilating Contractors"
+    ],
+    "rating": null,
+    "review_count": null,
+    "years_in_business": 50,
+    "yp_url": "https://www.yellowpages.com/kings-county-ny/mip/aladdin-plumbing-corp-548289617?lid=1002194113080",
+    "is_ad": false,
+    "parse_confidence": 1,
+    "warnings": []
+  }
+]
